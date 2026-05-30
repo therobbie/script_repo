@@ -18,9 +18,6 @@
 # appList holds list of installomator labels to install associated applications. Modify this variable to install apps you would like
 appList=("dialog" "dockutil" "microsoftvisualstudiocode" "sloth" "jamfpppcutility")
 
-# Grab currently logged in user
-localUserName="$(stat -f '%Su' /dev/console)"
-
 # Computer Name
 computerName="vmtest"
 
